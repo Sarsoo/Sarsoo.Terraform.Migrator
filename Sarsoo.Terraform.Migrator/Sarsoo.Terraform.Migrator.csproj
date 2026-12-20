@@ -5,11 +5,30 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <AssemblyName>tfm</AssemblyName>
+  </PropertyGroup>
+
+  <PropertyGroup>
+      <PublishAot>true</PublishAot>
+      <PublishSelfContained>true</PublishSelfContained>
+      <PublishTrimmed>true</PublishTrimmed>
+      <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+      <IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract>
+      <!--    <IsTrimmable>true</IsTrimmable>-->
+      <EnableAotAnalyzer>true</EnableAotAnalyzer>
+      <JsonSerializerIsReflectionEnabledByDefault>false</JsonSerializerIsReflectionEnabledByDefault>
+      <OptimizationPreference>Speed</OptimizationPreference>
+      <EnableConfigurationBindingGenerator>true</EnableConfigurationBindingGenerator>
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Sarsoo.Terraform" Version="0.0.3" />
+    <PackageReference Include="Sarsoo.Terraform" Version="0.0.4" />
     <PackageReference Include="Spectre.Console" Version="0.57.2" />
+    <PackageReference Include="System.CommandLine" Version="3.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Sarsoo.Terraform.Migrator.Core\Sarsoo.Terraform.Migrator.Core.csproj" />
   </ItemGroup>
 
 </Project>

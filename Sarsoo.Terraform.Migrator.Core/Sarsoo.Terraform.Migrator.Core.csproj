@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Sarsoo.Terraform" Version="0.0.4" />
+    <PackageReference Include="TerraformDotnet" Version="1.0.0" />
+    <PackageReference Include="TerraformDotnet.Hcl" Version="1.0.0" />
+  </ItemGroup>
+
+</Project>

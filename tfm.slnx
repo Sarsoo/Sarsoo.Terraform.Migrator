@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="Sarsoo.Terraform.Migrator.Core.Tests/Sarsoo.Terraform.Migrator.Core.Tests.csproj" />
+  <Project Path="Sarsoo.Terraform.Migrator.Core/Sarsoo.Terraform.Migrator.Core.csproj" />
   <Project Path="Sarsoo.Terraform.Migrator/Sarsoo.Terraform.Migrator.csproj" />
 </Solution>
